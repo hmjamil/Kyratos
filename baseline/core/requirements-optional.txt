@@ -1,0 +1,2 @@
+# Optional future SMT backend
+z3-solver>=4.12

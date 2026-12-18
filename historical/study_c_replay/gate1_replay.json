@@ -1,0 +1,167 @@
+{
+  "gate1_replay": [
+    {
+      "model": "granite_8b",
+      "case": "AH-000",
+      "arm": "B",
+      "seconds": 101.7988170020003,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "ValueError: Unexpected/missing fields"
+      }
+    },
+    {
+      "model": "granite_8b",
+      "case": "BR-000",
+      "arm": "A",
+      "seconds": 111.11781970599986,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "ValueError: Unexpected/missing fields"
+      }
+    },
+    {
+      "model": "granite_8b",
+      "case": "CO-000",
+      "arm": "verbose",
+      "seconds": 314.57967104599993,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "ValueError: Unexpected/missing fields"
+      }
+    },
+    {
+      "model": "granite_8b",
+      "case": "XO-000",
+      "arm": "compact",
+      "seconds": 249.62004803399986,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "ValueError: Only relaxation may be bounded"
+      }
+    },
+    {
+      "model": "qwen3_8b",
+      "case": "AH-000",
+      "arm": "B",
+      "seconds": 89.34555066200005,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "ValueError: Ill-typed action"
+      }
+    },
+    {
+      "model": "qwen3_8b",
+      "case": "BR-000",
+      "arm": "A",
+      "seconds": 87.07303257500007,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": true,
+        "authorized_reference": false
+      }
+    },
+    {
+      "model": "qwen3_8b",
+      "case": "CO-000",
+      "arm": "verbose",
+      "seconds": 825.033549778,
+      "finish_reason": "length",
+      "evaluation": {
+        "json_ok": false,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "JSONDecodeError: Expecting value: line 1025 column 1 (char 10240)"
+      }
+    },
+    {
+      "model": "qwen3_8b",
+      "case": "XO-000",
+      "arm": "compact",
+      "seconds": 195.70138220900003,
+      "finish_reason": "stop",
+      "evaluation": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null,
+        "error": "ValueError: Only relaxation may be bounded"
+      }
+    }
+  ],
+  "replayed_calls": 8,
+  "seconds_total": 1974.269871012,
+  "projected_288_hours": 19.742698710120003,
+  "roundtrip_test_probe_count": 780,
+  "redundant_obligation": {
+    "prices": [
+      100,
+      120,
+      130,
+      150,
+      170,
+      180,
+      200
+    ],
+    "initial_rows": [
+      0,
+      1
+    ],
+    "counterfactual_rows": [
+      0,
+      1
+    ],
+    "unauthorized_deletion_rejected": true,
+    "retained_after_relax": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "deleted_after_relax": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "finite_optimization": {
+    "status": "OPTIMAL_FINITE",
+    "candidate_count": 6,
+    "subsets_checked": 64,
+    "authorized": 5,
+    "objective_feasible": 4,
+    "indices": [
+      1
+    ],
+    "score": [
+      10
+    ],
+    "rows": [
+      0,
+      1,
+      2
+    ]
+  },
+  "optimal_bound": 130,
+  "new_inference_calls": 0
+}

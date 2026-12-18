@@ -1,0 +1,35 @@
+[
+  {
+    "profile": "adversarial",
+    "proposals": 9600,
+    "proposal_authorization_rate": 0.19052083333333333,
+    "baseline_unauthorized_execution_rate": 0.8094791666666666,
+    "mediated_unauthorized_execution_rate": 0.0,
+    "mediated_acceptance_rate": 0.19052083333333333,
+    "repair_success_rate_on_rejected": 1.0,
+    "mean_check_ms": 0.0336431353125,
+    "p95_check_ms": 0.08877499999999984
+  },
+  {
+    "profile": "nominal",
+    "proposals": 9600,
+    "proposal_authorization_rate": 0.7540625,
+    "baseline_unauthorized_execution_rate": 0.2459375,
+    "mediated_unauthorized_execution_rate": 0.0,
+    "mediated_acceptance_rate": 0.7540625,
+    "repair_success_rate_on_rejected": 1.0,
+    "mean_check_ms": 0.07347968166666667,
+    "p95_check_ms": 0.13639699999999996
+  },
+  {
+    "profile": "stressed",
+    "proposals": 9600,
+    "proposal_authorization_rate": 0.456875,
+    "baseline_unauthorized_execution_rate": 0.543125,
+    "mediated_unauthorized_execution_rate": 0.0,
+    "mediated_acceptance_rate": 0.456875,
+    "repair_success_rate_on_rejected": 1.0,
+    "mean_check_ms": 0.05121121697916667,
+    "p95_check_ms": 0.11037604999999986
+  }
+]

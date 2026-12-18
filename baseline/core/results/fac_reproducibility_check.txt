@@ -1,0 +1,2 @@
+Reproducibility checks passed: benchmark, boundary, ablation, stress, and scaling structure match archived expectations.
+Timing columns are intentionally excluded because they are hardware/load dependent.

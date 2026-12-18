@@ -1,0 +1,3 @@
+# KYRATOS — offline evaluation
+
+The original experiment source and response archives are in `inputs/`. The Python checker, authority representation, exact-rational finite solver, tests, persistent-evolution fixtures and response audit are in `engineering/`. From a clean environment with pytest installed, run `bash reproduce.sh`. The script verifies the inputs, runs 290 tests and compares five reproduced JSON outputs with the stored results. No inference or model files are required. Original observations remain unchanged; the counterfactual normalizer is a separate diagnostic. See `engineering/results/PROTOCOL.md` for the experiment scope.

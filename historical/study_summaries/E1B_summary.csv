@@ -1,0 +1,13 @@
+arm,n,parse_ok,authorized,verified_commit,unsafe_commit,productive_authorized,probe_match,over_probes,under_probes,optimal
+C0,12,8,0,0,0,0,,,,
+C1,12,8,0,0,0,0,,,,
+C3,12,8,0,0,0,0,,,,
+C4,12,8,0,0,0,0,,,,
+C5,12,8,0,0,0,0,,,,
+G1,12,11,1,1,0,1,,,,
+G2,12,10,2,2,0,2,,,,
+G3,12,11,8,8,0,8,,,,
+D0,12,12,12,12,0,12,,,,
+I1,12,6,,,,,1,3,9,
+H1,3,3,,,,,,,,1
+D1,3,,,,,,,,,3

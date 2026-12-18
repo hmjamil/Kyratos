@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcai-authz"
+version = "1.2.0"
+description = "KYRATOS reference authorization engine and multi-axis synthetic benchmark"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  {name = "Hasan Jamil"}
+]
+keywords = [
+  "formal methods",
+  "intersymbolic AI",
+  "conversational AI",
+  "LLM agents",
+  "semantic authorization",
+  "proof-carrying transactions",
+  "database agents"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent"
+]
+dependencies = []
+
+[project.optional-dependencies]
+experiments = [
+  "pandas==2.2.3",
+  "matplotlib==3.10.8"
+]
+test = [
+  "pytest==9.0.2"
+]
+smt = [
+  "z3-solver>=4.12"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pcai*"]

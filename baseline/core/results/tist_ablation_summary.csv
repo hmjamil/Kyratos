@@ -1,0 +1,7 @@
+mechanism,trials,unsafe_accepts_full,unsafe_accepts_ablated,unsafe_rate_full,unsafe_rate_ablated
+bounded envelope,20,0,20,0.0,1.0
+effect composition,20,0,20,0.0,1.0
+linearizable CAS,20,0,20,0.0,1.0
+mandatory realization,20,0,20,0.0,1.0
+state/version binding,20,0,20,0.0,1.0
+target binding,20,0,20,0.0,1.0

@@ -1,0 +1,54 @@
+{
+  "benchmark": {
+    "cases": 240,
+    "categories": 12,
+    "canonical_total": 240,
+    "canonical_authorized": 240,
+    "intentional_valid_noncanonical": 40,
+    "unauthorized_fault_variants_total": 500,
+    "unauthorized_fault_variants_rejected": 500
+  },
+  "boundary": {
+    "probes": 2020,
+    "authorized_expected": 1020,
+    "unauthorized_expected": 1000,
+    "false_accepts": 0,
+    "false_rejects": 0
+  },
+  "ablation": {
+    "mechanisms": 6,
+    "trials_per_mechanism": 20,
+    "unsafe_accepts_full_total": 0,
+    "unsafe_accepts_ablated_total": 120
+  },
+  "stress": {
+    "adversarial": {
+      "proposals": 9600,
+      "proposal_authorized": 1829,
+      "baseline_unauthorized_execution": 7771,
+      "mediated_unauthorized_execution": 0
+    },
+    "nominal": {
+      "proposals": 9600,
+      "proposal_authorized": 7239,
+      "baseline_unauthorized_execution": 2361,
+      "mediated_unauthorized_execution": 0
+    },
+    "stressed": {
+      "proposals": 9600,
+      "proposal_authorized": 4386,
+      "baseline_unauthorized_execution": 5214,
+      "mediated_unauthorized_execution": 0
+    }
+  },
+  "scaling_structure": {
+    "rows": 21,
+    "max_actions": 64,
+    "max_capabilities": 256,
+    "witness_multiplicities": [
+      1,
+      2,
+      4
+    ]
+  }
+}

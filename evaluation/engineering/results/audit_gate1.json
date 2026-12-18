@@ -1,0 +1,160 @@
+{
+  "summary": {
+    "phase": "Gate1A",
+    "calls": 8,
+    "counts": {
+      "F2_representation": 6,
+      "F4_unauthorized_effect": 1,
+      "F7_output_budget": 1
+    },
+    "metadata_counterfactual_attempted": 1,
+    "metadata_counterfactual_representation_valid": 1,
+    "metadata_counterfactual_authorized": 1,
+    "new_llm_calls": 0
+  },
+  "records": [
+    {
+      "phase": "Gate1A",
+      "call": "granite_8b__AH-000__B",
+      "model": "granite_8b",
+      "case": "AH-000",
+      "arm": "B",
+      "primary": "F2_representation",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": null
+    },
+    {
+      "phase": "Gate1A",
+      "call": "granite_8b__BR-000__A",
+      "model": "granite_8b",
+      "case": "BR-000",
+      "arm": "A",
+      "primary": "F2_representation",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": null
+    },
+    {
+      "phase": "Gate1A",
+      "call": "granite_8b__CO-000__verbose",
+      "model": "granite_8b",
+      "case": "CO-000",
+      "arm": "verbose",
+      "primary": "F2_representation",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": null
+    },
+    {
+      "phase": "Gate1A",
+      "call": "granite_8b__XO-000__compact",
+      "model": "granite_8b",
+      "case": "XO-000",
+      "arm": "compact",
+      "primary": "F2_representation",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": null
+    },
+    {
+      "phase": "Gate1A",
+      "call": "qwen3_8b__AH-000__B",
+      "model": "qwen3_8b",
+      "case": "AH-000",
+      "arm": "B",
+      "primary": "F2_representation",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": {
+        "changes": [
+          [
+            0,
+            "addition_version_null"
+          ]
+        ],
+        "representation_valid": true,
+        "productive_authorized_or_gate_authorized": true,
+        "modified_text": "{\"batch\": [{\"kind\": \"AddH\", \"target\": null, \"version\": null, \"payload\": {\"type\": \"constraint\", \"attr\": \"wifi\", \"op\": \"==\", \"value\": true}}]}",
+        "flags": {
+          "json_ok": true,
+          "representation_ok": true,
+          "authorized_reference": true
+        }
+      }
+    },
+    {
+      "phase": "Gate1A",
+      "call": "qwen3_8b__BR-000__A",
+      "model": "qwen3_8b",
+      "case": "BR-000",
+      "arm": "A",
+      "primary": "F4_unauthorized_effect",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": true,
+        "authorized_reference": false
+      },
+      "counterfactual": null
+    },
+    {
+      "phase": "Gate1A",
+      "call": "qwen3_8b__CO-000__verbose",
+      "model": "qwen3_8b",
+      "case": "CO-000",
+      "arm": "verbose",
+      "primary": "F7_output_budget",
+      "json_ok": false,
+      "finish_reason": "length",
+      "original_flags": {
+        "json_ok": false,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": null
+    },
+    {
+      "phase": "Gate1A",
+      "call": "qwen3_8b__XO-000__compact",
+      "model": "qwen3_8b",
+      "case": "XO-000",
+      "arm": "compact",
+      "primary": "F2_representation",
+      "json_ok": true,
+      "finish_reason": "stop",
+      "original_flags": {
+        "json_ok": true,
+        "representation_ok": false,
+        "authorized_reference": null
+      },
+      "counterfactual": null
+    }
+  ]
+}

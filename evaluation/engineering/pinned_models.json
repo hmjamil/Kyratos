@@ -1,0 +1,28 @@
+[
+  {
+    "label": "qwen3_8b",
+    "model": "Qwen/Qwen3-8B-GGUF",
+    "filename": "Qwen3-8B-Q4_K_M.gguf",
+    "n_ctx": 4096,
+    "max_output_tokens": 1024,
+    "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+    "weight_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "weight_bytes": 5027783488,
+    "backend_version": "0.3.16",
+    "temperature": 0.0,
+    "seed": 20261205
+  },
+  {
+    "label": "granite_8b",
+    "model": "ibm-granite/granite-3.3-8b-instruct-GGUF",
+    "filename": "granite-3.3-8b-instruct-Q4_K_M.gguf",
+    "n_ctx": 4096,
+    "max_output_tokens": 1024,
+    "revision": "e40e9dd739c7be00fa965c16ce167088190ce114",
+    "weight_sha256": "77bcee066a76dcdd10d0d123c87e32c8ec2c74e31b6ffd87ebee49c9ac215dca",
+    "weight_bytes": 4942873344,
+    "backend_version": "0.3.16",
+    "temperature": 0.0,
+    "seed": 20261205
+  }
+]

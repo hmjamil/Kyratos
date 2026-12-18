@@ -1,0 +1,4 @@
+    profile  proposals  proposal_authorization_rate  baseline_unauthorized_execution_rate  mediated_unauthorized_execution_rate  mediated_acceptance_rate  repair_success_rate_on_rejected  mean_check_ms  p95_check_ms
+adversarial       9600                     0.190521                              0.809479                                   0.0                  0.190521                              1.0       0.033643      0.088775
+    nominal       9600                     0.754062                              0.245938                                   0.0                  0.754062                              1.0       0.073480      0.136397
+   stressed       9600                     0.456875                              0.543125                                   0.0                  0.456875                              1.0       0.051211      0.110376

@@ -1,0 +1,38 @@
+[
+  {
+    "a": "G1",
+    "b": "C1",
+    "paired_n": 12,
+    "a_only_authorized": 1,
+    "b_only_authorized": 0,
+    "a_only_parse": 3,
+    "b_only_parse": 0
+  },
+  {
+    "a": "G2",
+    "b": "G1",
+    "paired_n": 12,
+    "a_only_authorized": 1,
+    "b_only_authorized": 0,
+    "a_only_parse": 1,
+    "b_only_parse": 2
+  },
+  {
+    "a": "G3",
+    "b": "D0",
+    "paired_n": 12,
+    "a_only_authorized": 0,
+    "b_only_authorized": 4,
+    "a_only_parse": 0,
+    "b_only_parse": 1
+  },
+  {
+    "a": "G3",
+    "b": "G2",
+    "paired_n": 12,
+    "a_only_authorized": 6,
+    "b_only_authorized": 0,
+    "a_only_parse": 1,
+    "b_only_parse": 0
+  }
+]

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Cite the KYRATOS Zenodo record once assigned.
+title: 'KYRATOS: Semantic Authority Conservation — Computational Reproducibility Artifacts'
+type: software
+authors:
+  - given-names: Hasan
+    family-names: Jamil
+    affiliation: University of Idaho
+keywords:
+  - semantic authority conservation
+  - conversational query agents
+  - proof-carrying transactions
+  - formal methods
+  - reproducibility

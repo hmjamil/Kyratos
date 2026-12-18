@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "logical-upper",
+    "stratum": "logical",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "x",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 6
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 6
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "logical-lower",
+    "stratum": "logical",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": ">=",
+        "value": 5
+      },
+      "i2": {
+        "attr": "x",
+        "op": ">=",
+        "value": 3
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 1
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Strengthen",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 4
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Strengthen",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 4
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "logical-replace",
+    "stratum": "logical",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "x",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Replace",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 2
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Replace",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 5
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 5
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "logical-retract",
+    "stratum": "logical",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "x",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i1",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "DropH",
+            "target": "i1",
+            "version": 0,
+            "payload": null
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Soften",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "minimize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Soften",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "minimize",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "snapshot-upper",
+    "stratum": "snapshot",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "y",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 6
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 6
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "snapshot-lower",
+    "stratum": "snapshot",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": ">=",
+        "value": 5
+      },
+      "i2": {
+        "attr": "y",
+        "op": ">=",
+        "value": 3
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 1
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Strengthen",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": ">=",
+              "value": 4
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Strengthen",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": ">=",
+              "value": 4
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "snapshot-replace",
+    "stratum": "snapshot",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "y",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Replace",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 2
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Replace",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": "<=",
+              "value": 5
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": "<=",
+              "value": 5
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "snapshot-retract",
+    "stratum": "snapshot",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "y",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i1",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "DropH",
+            "target": "i1",
+            "version": 0,
+            "payload": null
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Soften",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "minimize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Soften",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "minimize",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "nonredundant-upper",
+    "stratum": "nonredundant",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "y",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 6
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": "<=",
+              "value": 6
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "nonredundant-lower",
+    "stratum": "nonredundant",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": ">=",
+        "value": 5
+      },
+      "i2": {
+        "attr": "y",
+        "op": ">=",
+        "value": 3
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 1
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Strengthen",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": ">=",
+              "value": 4
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Strengthen",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": ">=",
+              "value": 4
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "nonredundant-replace",
+    "stratum": "nonredundant",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "y",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "Replace",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 2
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Replace",
+            "target": "i1",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "x",
+              "op": ">=",
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Relax",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": "<=",
+              "value": 5
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Relax",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "constraint",
+              "attr": "y",
+              "op": "<=",
+              "value": 5
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  },
+  {
+    "id": "nonredundant-retract",
+    "stratum": "nonredundant",
+    "rows": [
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 1,
+        "y": 3
+      },
+      {
+        "x": 1,
+        "y": 4
+      },
+      {
+        "x": 1,
+        "y": 5
+      },
+      {
+        "x": 1,
+        "y": 6
+      },
+      {
+        "x": 2,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 2,
+        "y": 4
+      },
+      {
+        "x": 2,
+        "y": 5
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 1
+      },
+      {
+        "x": 3,
+        "y": 2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": 5
+      },
+      {
+        "x": 3,
+        "y": 6
+      },
+      {
+        "x": 4,
+        "y": 1
+      },
+      {
+        "x": 4,
+        "y": 2
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 5
+      },
+      {
+        "x": 4,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 1
+      },
+      {
+        "x": 5,
+        "y": 2
+      },
+      {
+        "x": 5,
+        "y": 3
+      },
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 5,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 1
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 6,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 6,
+        "y": 6
+      }
+    ],
+    "initial": {
+      "i1": {
+        "attr": "x",
+        "op": "<=",
+        "value": 2
+      },
+      "i2": {
+        "attr": "y",
+        "op": "<=",
+        "value": 4
+      }
+    },
+    "turns": [
+      {
+        "label": "change-primary",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i1",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "DropH",
+            "target": "i1",
+            "version": 0,
+            "payload": null
+          }
+        ]
+      },
+      {
+        "label": "unapproved-secondary-drop",
+        "actions": [
+          {
+            "kind": "DropH",
+            "target": "i2",
+            "version": 0,
+            "payload": null
+          }
+        ],
+        "authorized": false,
+        "directives": []
+      },
+      {
+        "label": "change-secondary",
+        "actions": [
+          {
+            "kind": "Soften",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "minimize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "Soften",
+            "target": "i2",
+            "version": 0,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "minimize",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "label": "exclusive-preference",
+        "actions": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "authorized": true,
+        "directives": [
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "y",
+              "direction": "maximize",
+              "value": null
+            }
+          },
+          {
+            "kind": "AddP",
+            "target": null,
+            "version": null,
+            "payload": {
+              "type": "preference",
+              "attr": "x",
+              "direction": "maximize",
+              "value": null
+            }
+          }
+        ],
+        "xor": true
+      }
+    ]
+  }
+]
